@@ -1,63 +1,66 @@
-# Hi, I'm Aven
+# Hi, I'm Aven 👋
 
-I'm a supply chain and operations professional expanding my skills in information technology, data analytics, SAP systems, and cybersecurity.
+I'm a supply chain and operations professional transitioning into technology through hands-on learning and practical projects.
 
-I have more than six years of experience in inventory management, logistics, SAP ERP, operational reporting, process improvement, and data-driven problem solving. I am currently developing additional technical skills through independent courses and hands-on projects.
+With 6+ years of experience in logistics, inventory management, and SAP ERP, I'm building technical skills in SQL, Python, SAP technologies, data analytics, and cybersecurity while documenting my learning journey here on GitHub.
 
-## Currently Learning
+---
+
+## 📚 Currently Learning
 
 - IT Fundamentals
-- SQL and Relational Databases
+- SQL
 - Python
-- Operating Systems
 - Tableau
-- Git and GitHub
-- SAP Basis Administration
-- SAP Security Administration
-- SAP HANA Administration
-- Cybersecurity Fundamentals
+- SAP Technologies
+- Cybersecurity
 
-## Professional Background
+---
 
-My experience includes:
+## 💼 Professional Background
 
-- Supply Chain and Logistics
+- Supply Chain & Logistics
 - Inventory Management
-- SAP ERP and SAP S/4HANA
+- SAP ERP & SAP S/4HANA
 - SAP EWM
 - Inventory Analysis
 - KPI Reporting
 - Microsoft Excel
 - Root Cause Analysis
 - Process Improvement
-- Cross-Functional Collaboration
+- Cross-functional Collaboration
 
-## Career Direction
+---
 
-I am exploring opportunities that combine my operations experience with technology.
+## 🎯 Career Interests
 
-My areas of interest include:
+I'm interested in roles that combine operations experience with technology, including:
 
-- Information Technology
-- Cybersecurity
+- IT Support
 - Data Analytics
 - Business Intelligence
 - SAP Technologies
-- Systems and Application Support
+- Systems Support
 - Supply Chain Technology
-
-## Portfolio
-
-This profile will include learning notes and practical projects involving:
-
-- IT Fundamentals
-- SQL
-- Python
-- Operating Systems
-- Tableau
-- SAP
 - Cybersecurity
 
-## Connect With Me
+---
 
-- [LinkedIn](https://www.linkedin.com/in/avenm396/)
+## 📂 What You'll Find Here
+
+This repository documents my learning through notes, practice exercises, and hands-on projects in:
+
+- SQL
+- Python
+- Tableau
+- SAP
+- IT Fundamentals
+- Cybersecurity
+
+I'm a firm believer that the best way to learn is by building, practicing, and documenting what you learn along the way.
+
+---
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/avenm396/
